@@ -1,0 +1,21 @@
+{
+  "name": "Spark Robin",
+  "short_name": "SparkRobin",
+  "description": "Spark Robin AI video generator preview for text-to-video and image-to-video briefs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E85D2D",
+  "icons": [
+    {
+      "src": "/brand/logo-mark-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/logo-mark-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
